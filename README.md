@@ -32,6 +32,7 @@ Olá, user! Me chamo Jefferson, tenho 17 anos e sou natural de Piaui. Estou estu
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![ARDUINI](https://img.shields.io/badge/ARDUINO-white?style=for-the-badge&logo=arduino&logoColor=white&labelColor=blue&color=blue)
 
 ## 📜 History
 Tudo começou com minha paixão por jogos, desde cedo tendo contato com tecnologias como laptop, celular e computador... Até que um certo dia me perguntei "Como faço pra criar oque eu quero?", e essa perguntou me despertou a paixão por computação e progamação, desde 14 anos ja fui buscando esse contato com a progamação, de apps criados em sites low-code/no-code até os dias atuais que sei Python (Minha principal linguagem), C++, Rust entre outras além de frameworks complexos como Django para desenvolvimento de APIs, continuando nessa paixão, estou cursando Desenvolvimento de Sistemas junto com o ensino médio, almejando sempre o melhor, como intercambios e projetos internacionais!
