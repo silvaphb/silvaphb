@@ -9,7 +9,7 @@ Olá, user! Me chamo Jefferson, tenho 17 anos e sou natural de Piaui. Estou estu
 ![Anurag's GitHub stats](https://github-readme-stats.zcy.dev/api?username=silvaphb&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.zcy.dev/api/top-langs?username=silvaphb&layout=compact&theme=tokyonight)
 
-## 🤖 Stack
+## 💻 Stack
 ### Languages / Markup Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Rust](https://img.shields.io/badge/rust-white?style=for-the-badge&logo=rust&logoColor=%23fffffff&labelColor=red&color=red)
